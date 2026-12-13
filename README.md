@@ -92,4 +92,4 @@ The dataset is not included because it is large. Download it from Kaggle: "Brazi
 
 ## Author
 
-[Your Name] | [LinkedIn link] | [Email]
+[Richa Kumari] | [www.linkedin.com/in/richa-kumari-6270a4327]| [kumariricha2123@gmail.com ]
