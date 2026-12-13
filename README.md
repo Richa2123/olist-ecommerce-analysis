@@ -1,5 +1,6 @@
 # Olist E-commerce Analysis: Growth, Customers and Delivery
 
+
 An end-to-end analysis of about 100,000 orders from Olist, a Brazilian online marketplace (2016 to 2018). I cleaned the data in Python, answered business questions in PostgreSQL, and built a 5-page Power BI dashboard. Every number in the dashboard was checked against a SQL query.
 
 **Tools:** Python (pandas, matplotlib, seaborn, scikit-learn), PostgreSQL, Power BI (DAX)
